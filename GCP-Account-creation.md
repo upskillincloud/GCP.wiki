@@ -18,6 +18,19 @@ Step 1:
 
 ![image](https://github.com/user-attachments/assets/31395aa5-ddd1-427e-83f0-e884d9bc5fda)
 
+![image](https://github.com/user-attachments/assets/b464331d-bff0-432e-967a-2f82d5695ab1)
+
+![image](https://github.com/user-attachments/assets/2be11056-367a-44e8-af7f-31a1ade1a55c)
+
+![image](https://github.com/user-attachments/assets/65aafb32-29c9-4d8b-a6f1-c13d4ae96ef0)
+
+
+![image](https://github.com/user-attachments/assets/1dea4f2a-662c-4953-ab71-7433f8f260a8)
+
+![image](https://github.com/user-attachments/assets/520d12f6-69bc-4763-845d-b2503e145fd9)
+
+
+
 
 
 
