@@ -27,4 +27,13 @@ Create a custom VPC
 ![image](https://github.com/user-attachments/assets/9c639ca1-1935-4d24-b4b6-e4571ce10210)
 
 
+Add another subnet:
+
+![image](https://github.com/user-attachments/assets/925bffa4-ab5f-4477-b1ba-1835f83b129b)
+
+
+![image](https://github.com/user-attachments/assets/8ae15ecc-e426-44b1-8606-bf99dae39bcf)
+
+
+
 
