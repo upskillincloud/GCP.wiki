@@ -15,3 +15,9 @@ Delete
 ![image](https://github.com/user-attachments/assets/eb94293c-291f-4bee-90d7-3b2ca71f17ca)
 
 ![image](https://github.com/user-attachments/assets/bc8f6c96-4a99-4949-a852-c8c404c80aca)
+
+
+to validate deleted project
+![image](https://github.com/user-attachments/assets/b002ee25-cfeb-4531-943e-9ede12b38ddd)
+
+
