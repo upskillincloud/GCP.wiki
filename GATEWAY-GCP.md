@@ -27,6 +27,17 @@ If the resource has external IP address it will have internet gateway. We cannot
 
 ![image](https://github.com/user-attachments/assets/8c89bf72-7001-4478-9b5a-55e9247d7ebb)
 
+# Service Gateway in GCP
+
+![image](https://github.com/user-attachments/assets/ba0cfd8a-7d19-4992-a1a4-0592d8acb66c)
+
+![image](https://github.com/user-attachments/assets/bdd26937-8067-4c32-b7a6-632a5d9342e2)
+
+
+Private Google Access enable
+
+![image](https://github.com/user-attachments/assets/6847042e-fd8c-43aa-87b4-295d2993e364)
+
 
 
 
