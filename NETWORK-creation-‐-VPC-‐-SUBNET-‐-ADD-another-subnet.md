@@ -37,6 +37,7 @@ Add another subnet:
 
 ### How to check routes
 
-![image](https://github.com/user-attachments/assets/9b32d345-b56b-4c87-b9bc-dde2ddbcfa54)
+![image](https://github.com/user-attachments/assets/2bb2a477-fa70-420a-8d20-2c656dbfac86)
+
 
 
