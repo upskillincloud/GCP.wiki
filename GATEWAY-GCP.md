@@ -21,3 +21,14 @@ If the resource has external IP address it will have internet gateway. We cannot
 
 ![image](https://github.com/user-attachments/assets/0861de63-f790-4e54-9fa5-fd57bc7d9aa8)
 
+**Proceeding with NAT **
+
+![image](https://github.com/user-attachments/assets/8fed01ec-992d-43ee-9f3e-3b3aaeede3c3)
+
+![image](https://github.com/user-attachments/assets/8c89bf72-7001-4478-9b5a-55e9247d7ebb)
+
+
+
+
+
+
