@@ -16,4 +16,8 @@ If the resource has external IP address it will have internet gateway. We cannot
 
 ## Create Cloud Router
 
+![image](https://github.com/user-attachments/assets/1675d30e-38c9-4d0d-8589-6151da146eab)
+
+
+![image](https://github.com/user-attachments/assets/0861de63-f790-4e54-9fa5-fd57bc7d9aa8)
 
