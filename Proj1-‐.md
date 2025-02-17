@@ -2,3 +2,12 @@
 # Create project
 
 ![image](https://github.com/user-attachments/assets/4aac948a-3a83-488a-a585-42a68de6e9f3)
+
+# Activate API to view the network
+
+![image](https://github.com/user-attachments/assets/07714bfc-5b72-4da4-92d4-e634374f75d4)
+
+# Activate the Compute Engine API
+
+![image](https://github.com/user-attachments/assets/41fea6e3-0125-40f8-ad97-a8ea1eb8ac04)
+
