@@ -11,3 +11,6 @@
 
 ![image](https://github.com/user-attachments/assets/41fea6e3-0125-40f8-ad97-a8ea1eb8ac04)
 
+# Validate the network
+
+![image](https://github.com/user-attachments/assets/31f91335-b051-4bc6-87f2-0b5a46ed651f)
