@@ -21,5 +21,13 @@
 
 ![image](https://github.com/user-attachments/assets/202d7829-d574-4b31-b74a-967cbdb68ce2)
 
+# VPC creation
+
+![image](https://github.com/user-attachments/assets/98d480e4-ba8c-45f7-8163-7681f7c4e9a3)
+
+
+![image](https://github.com/user-attachments/assets/8facda18-1291-4310-b266-7ba9c42bb9b8)
+
+
 
 
