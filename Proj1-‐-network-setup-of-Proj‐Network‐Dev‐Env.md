@@ -14,3 +14,8 @@
 # Validate the network
 
 ![image](https://github.com/user-attachments/assets/31f91335-b051-4bc6-87f2-0b5a46ed651f)
+
+# remove the default network.
+
+![image](https://github.com/user-attachments/assets/4e8fd688-f4dd-432f-af66-f65a26207813)
+
