@@ -14,5 +14,22 @@ https://cloud.google.com/identity/docs/set-up-cloud-identity-admin
 
 ![image](https://github.com/user-attachments/assets/7aa22f16-a132-49ff-ab91-b300bf805bcc)
 
+![image](https://github.com/user-attachments/assets/69a97fc2-76d4-426c-9892-38d5329bc61c)
+
+![image](https://github.com/user-attachments/assets/1d51e650-8e16-4659-b908-9f76aa18d4ff)
+
+
+![image](https://github.com/user-attachments/assets/efc4a323-b792-4459-9144-9d1e3211c439)
+
+
+![image](https://github.com/user-attachments/assets/08cddb04-3fa8-4875-b90d-ad2d2761d419)
+
+
+![image](https://github.com/user-attachments/assets/5c48cfe7-febd-4b82-9429-68028e757b27)
+
+
+![image](https://github.com/user-attachments/assets/05370421-b446-48a6-a7de-2dd68f393f0b)
+
+
 
 
