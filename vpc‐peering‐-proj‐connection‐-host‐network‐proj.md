@@ -32,5 +32,9 @@ Inactive because we have not set peering on other end. Peering has to be on both
 
 ![image](https://github.com/user-attachments/assets/ab54242d-501e-4527-95ca-c73891601081)
 
+## Routes got updated
+
+![image](https://github.com/user-attachments/assets/c4a11bf6-8632-41e9-8ff2-ae0cd1984a15)
+
 
 
