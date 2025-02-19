@@ -12,6 +12,9 @@ Routes before peering
 
 ![image](https://github.com/user-attachments/assets/66407909-2149-405a-806f-6674128df8c2)
 
+![image](https://github.com/user-attachments/assets/e1526de3-a42e-49fb-b5fe-1f928a811c91)
+
+
 
 
 
