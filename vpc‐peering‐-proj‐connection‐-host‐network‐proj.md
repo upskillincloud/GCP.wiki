@@ -20,6 +20,7 @@ Routes before peering
 ![image](https://github.com/user-attachments/assets/8b28be79-a5bb-4db7-a1f2-9cf526056fb1)
 
 
+Inactive because we have not set peering on other end. Peering has to be on both sides.
 
 
 
