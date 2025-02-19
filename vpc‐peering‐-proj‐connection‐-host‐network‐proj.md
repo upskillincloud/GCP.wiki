@@ -23,5 +23,8 @@ Routes before peering
 Inactive because we have not set peering on other end. Peering has to be on both sides.
 
 
+![image](https://github.com/user-attachments/assets/b1dbfd80-1a1a-43ad-a647-b6016739d7f9)
+
+![image](https://github.com/user-attachments/assets/536d97d5-2b63-4d25-99fc-03722618ffab)
 
 
