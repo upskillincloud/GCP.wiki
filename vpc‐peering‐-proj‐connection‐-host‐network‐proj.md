@@ -1,0 +1,17 @@
+interconnect - proj-connection- host-network-proj
+
+Routes before peering
+
+![image](https://github.com/user-attachments/assets/045d40b4-b2d1-4786-ac05-330274e4b5bc)
+
+
+![image](https://github.com/user-attachments/assets/5d729d4a-9a66-47f5-baf3-015835f792e7)
+
+
+![image](https://github.com/user-attachments/assets/acad0c9f-1abb-4813-bf33-3daa16b3dedf)
+
+![image](https://github.com/user-attachments/assets/66407909-2149-405a-806f-6674128df8c2)
+
+
+
+
