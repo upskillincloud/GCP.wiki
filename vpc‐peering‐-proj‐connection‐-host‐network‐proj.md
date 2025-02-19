@@ -15,6 +15,12 @@ Routes before peering
 ![image](https://github.com/user-attachments/assets/e1526de3-a42e-49fb-b5fe-1f928a811c91)
 
 
+# Status - inactive
+
+![image](https://github.com/user-attachments/assets/8b28be79-a5bb-4db7-a1f2-9cf526056fb1)
+
+
+
 
 
 
