@@ -9,3 +9,17 @@ https://www.youtube.com/watch?v=XVBtdNIi7Yw
 
 
 ![image](https://github.com/user-attachments/assets/cb7cad6a-9c9e-497d-9983-ca5ca8499f18)
+
+# create interconnect
+
+![image](https://github.com/user-attachments/assets/c834d011-5863-439b-a4d5-27707b95622e)
+
+![image](https://github.com/user-attachments/assets/23731cf8-84e5-40c8-b52a-c68136a18f5c)
+
+![image](https://github.com/user-attachments/assets/487344a7-27a2-4014-bf26-2171910f859e)
+
+![image](https://github.com/user-attachments/assets/497f150e-342c-4c1b-b04d-31a387b975a3)
+
+![image](https://github.com/user-attachments/assets/d47f662a-db49-493e-848a-c43010d2349c)
+
+
