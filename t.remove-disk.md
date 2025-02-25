@@ -1,4 +1,4 @@
-## detach from instanc eby click on edit
+## detach from instance by click on edit
 
 ![image](https://github.com/user-attachments/assets/3feabcb8-9215-4955-b122-4256eb05c386)
 
