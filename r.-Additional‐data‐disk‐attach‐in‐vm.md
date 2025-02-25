@@ -6,7 +6,10 @@
 
 ![image](https://github.com/user-attachments/assets/6e7f5c18-ca46-4a27-ad0b-ca06998f931e)
 
-![image](https://github.com/user-attachments/assets/3474d83d-032f-41dd-a580-a7624434acb8)
+## Disk should be in same zone where instance is present
+
+![image](https://github.com/user-attachments/assets/c121773b-dd4f-4678-b9f5-8fdd50ab1707)
+
 
 # Attach to instance
 
