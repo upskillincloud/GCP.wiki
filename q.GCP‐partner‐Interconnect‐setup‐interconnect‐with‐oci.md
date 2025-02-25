@@ -33,5 +33,15 @@ https://www.youtube.com/watch?v=XVBtdNIi7Yw
 ![image](https://github.com/user-attachments/assets/4d32c90d-d66e-4543-924a-e88378345251)
 
 
+## Update the BGP session details
+
+![image](https://github.com/user-attachments/assets/3bff2461-e6f8-45d5-b49c-a3a8d7baf65f)
+
+![image](https://github.com/user-attachments/assets/3d1d34ca-793a-43f1-acd6-35ba0976858a)
+
+
+![image](https://github.com/user-attachments/assets/cc3d58cf-b818-4543-8d20-507832b707a7)
+
+
 
 
