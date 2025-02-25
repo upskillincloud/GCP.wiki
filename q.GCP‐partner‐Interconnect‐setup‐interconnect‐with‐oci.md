@@ -35,7 +35,8 @@ https://www.youtube.com/watch?v=XVBtdNIi7Yw
 
 ## Update the BGP session details
 
-![image](https://github.com/user-attachments/assets/3bff2461-e6f8-45d5-b49c-a3a8d7baf65f)
+![image](https://github.com/user-attachments/assets/3ff741af-d0ad-4eb7-8564-31fd4fe7b33e)
+
 
 ![image](https://github.com/user-attachments/assets/3d1d34ca-793a-43f1-acd6-35ba0976858a)
 
