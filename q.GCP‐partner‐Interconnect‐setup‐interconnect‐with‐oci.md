@@ -21,5 +21,14 @@ https://www.youtube.com/watch?v=XVBtdNIi7Yw
 ![image](https://github.com/user-attachments/assets/497f150e-342c-4c1b-b04d-31a387b975a3)
 
 ![image](https://github.com/user-attachments/assets/d47f662a-db49-493e-848a-c43010d2349c)
+## vlan attachment
+![image](https://github.com/user-attachments/assets/6f26ffd9-fac1-4b48-838c-e21e3851d659)
+
+
+![image](https://github.com/user-attachments/assets/22d5e0de-1def-43f0-83c4-2b5850ed943f)
+
+
+![image](https://github.com/user-attachments/assets/e5ba9af5-7615-4487-90b3-65289dffe990)
+
 
 
