@@ -6,4 +6,15 @@
 
 ![image](https://github.com/user-attachments/assets/6e7f5c18-ca46-4a27-ad0b-ca06998f931e)
 
+![image](https://github.com/user-attachments/assets/3474d83d-032f-41dd-a580-a7624434acb8)
+
+# Attach to instance
+
+## goto instance -> click on edit
+
+![image](https://github.com/user-attachments/assets/b9856b6f-af33-49cf-8ec2-0f278121f212)
+
+
+
+
 
