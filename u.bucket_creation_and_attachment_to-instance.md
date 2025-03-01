@@ -13,4 +13,44 @@
 ![image](https://github.com/user-attachments/assets/57bed435-3fba-452c-8362-fe5abcb64063)
 
 
+## list bucket
+
+```
+gsutil ls
+```
+![image](https://github.com/user-attachments/assets/fb6dd54e-d570-4030-8b5b-4b2115035fef)
+
+
+## To Access files in a bucket
+
+```
+gsutil ls gs://test-bucketforinstance1/
+```
+
+![image](https://github.com/user-attachments/assets/b490d3fb-de8c-4c86-a175-ee338e6c2ae7)
+
+
+## To Copy file from Bucket to Local Storage
+
+```
+gsutil cp gs://test-bucketforinstance1/sample.xlsx .
+```
+
+![image](https://github.com/user-attachments/assets/3a281dcb-0bb9-4b10-a450-b228434fe61a)
+
+## To Copy file from local volume to object Storage
+
+```
+gsutil cp sample1.xlsx gs://test-bucketforinstance1/
+```
+
+### Error
+
+![image](https://github.com/user-attachments/assets/9f06b33f-8f1b-4f05-aa2b-b635d171a11f)
+
+
+This is due to role assigned to service account through which COmpute is accessing
+
+
+
 
