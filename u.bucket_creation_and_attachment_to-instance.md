@@ -51,6 +51,25 @@ gsutil cp sample1.xlsx gs://test-bucketforinstance1/
 
 This is due to role assigned to service account through which COmpute is accessing
 
+![image](https://github.com/user-attachments/assets/967ea0eb-fe42-4e4c-a8cc-4565f2cfd343)
+
+#### Stop the VM to edit the role for service account
+
+![image](https://github.com/user-attachments/assets/ca59d31f-9a0c-4b9d-9c27-f6097ad762e8)
+
+#### Click on Edit and set the full access for storage.
+
+![image](https://github.com/user-attachments/assets/888ff777-9d6e-4469-bc2e-8b31e447253b)
+
+![image](https://github.com/user-attachments/assets/abbb1d94-6956-4108-8577-977c60c441d6)
+
+![image](https://github.com/user-attachments/assets/dd9f5526-425e-4562-acb3-dcaaaf9084a5)
+
+
+
+
+
+
 
 
 
