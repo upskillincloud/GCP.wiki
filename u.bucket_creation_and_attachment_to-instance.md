@@ -70,6 +70,39 @@ This is due to role assigned to service account through which COmpute is accessi
 ![image](https://github.com/user-attachments/assets/e490c00e-50e3-4ea8-9724-28e9b7f5b211)
 
 
+#### Remove gsutil cache
+
+As the checnges are not reflecting, ew need to remove the gsutil cache
+
+```
+cd .gsutil
+rm gcecredcache
+```
+![image](https://github.com/user-attachments/assets/0086ead5-a793-4c6e-b612-80cbc32eef6a)
+
+
+if still issue then remove all content inside gsutil
+
+```
+cd .gsutil
+rm -rf *
+```
+
+![image](https://github.com/user-attachments/assets/0e9a489d-1a5d-4f26-8dde-83a095adc8df)
+
+
+#### Transfer the file to storage
+
+```
+gsutil cp sample1.xlsx gs://test-bucketforinstance1/
+```
+
+![image](https://github.com/user-attachments/assets/8e2e207d-23dd-42a6-b7e6-bcccf0ca45eb)
+
+
+![image](https://github.com/user-attachments/assets/68dd9da5-292c-4759-ad23-6158181d7a80)
+
+
 
 
 
