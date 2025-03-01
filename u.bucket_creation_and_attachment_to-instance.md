@@ -65,6 +65,10 @@ This is due to role assigned to service account through which COmpute is accessi
 
 ![image](https://github.com/user-attachments/assets/dd9f5526-425e-4562-acb3-dcaaaf9084a5)
 
+#### Start the instance
+
+![image](https://github.com/user-attachments/assets/e490c00e-50e3-4ea8-9724-28e9b7f5b211)
+
 
 
 
