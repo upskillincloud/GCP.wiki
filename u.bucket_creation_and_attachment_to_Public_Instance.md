@@ -102,6 +102,13 @@ gsutil cp sample1.xlsx gs://test-bucketforinstance1/
 
 ![image](https://github.com/user-attachments/assets/68dd9da5-292c-4759-ad23-6158181d7a80)
 
+## This connectivity was possible due to private google access.
+
+![image](https://github.com/user-attachments/assets/cbd1c6e9-3ac8-4d38-bb63-8bd993df8eec)
+
+
+
+
 
 
 
