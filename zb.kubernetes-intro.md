@@ -17,3 +17,6 @@ https://youtu.be/oNioR_IRGAg
 Nodes are computes or VM having Pods
 ![image](https://github.com/user-attachments/assets/998f95fd-88a3-405d-8ef3-189d61e94a6b)
 
+![image](https://github.com/user-attachments/assets/629723f3-7bb0-46bf-8919-5a1714aa0b51)
+
+
