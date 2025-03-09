@@ -22,3 +22,5 @@ Nodes are computes or VM having Pods
 ## KUBECTL
 ![image](https://github.com/user-attachments/assets/22234437-05bc-4649-b977-a135cf0ec760)
 
+etcd
+![image](https://github.com/user-attachments/assets/6228de1a-9913-4cdd-a7e3-650792780b55)
