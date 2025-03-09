@@ -13,5 +13,6 @@ Linux technologies
 
 ![image](https://github.com/user-attachments/assets/a0ff2e30-a53d-4ceb-b5f3-87e17fd43a2d)
 
+![image](https://github.com/user-attachments/assets/dcd31191-c398-49fc-a96e-0fd3ccd12504)
 
 
