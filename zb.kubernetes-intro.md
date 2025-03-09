@@ -19,4 +19,6 @@ Nodes are computes or VM having Pods
 
 ![image](https://github.com/user-attachments/assets/629723f3-7bb0-46bf-8919-5a1714aa0b51)
 
+## KUBECTL
+![image](https://github.com/user-attachments/assets/22234437-05bc-4649-b977-a135cf0ec760)
 
