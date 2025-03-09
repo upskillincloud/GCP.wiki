@@ -13,3 +13,7 @@ https://youtu.be/oNioR_IRGAg
 ![image](https://github.com/user-attachments/assets/c8b00590-4168-471e-a990-95c76f21e4ed)
 
 ![image](https://github.com/user-attachments/assets/aada6457-d084-43b2-ad12-7cccfbc24a3a)
+
+Nodes are computes or VM having Pods
+![image](https://github.com/user-attachments/assets/998f95fd-88a3-405d-8ef3-189d61e94a6b)
+
