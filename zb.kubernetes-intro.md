@@ -28,3 +28,6 @@ Nodes are computes or VM having Pods
 ## kube-scheduler
 ![image](https://github.com/user-attachments/assets/4f4591bf-0f44-4193-af81-0c8f334dbb07)
 
+![image](https://github.com/user-attachments/assets/bdf761e8-9586-4aa8-ba57-043a345a4712)
+
+
