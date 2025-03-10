@@ -30,4 +30,6 @@ Nodes are computes or VM having Pods
 
 ![image](https://github.com/user-attachments/assets/bdf761e8-9586-4aa8-ba57-043a345a4712)
 
+![image](https://github.com/user-attachments/assets/9ddf4880-f217-4f25-bd12-1004897cd646)
+
 
