@@ -41,3 +41,6 @@ Nodes are computes or VM having Pods
 # We can think kublet as an agent in each node.
 ![image](https://github.com/user-attachments/assets/e2f82d4c-9c9c-4061-b5cd-df49a364fd38)
 
+## Controler uses kublet to start the nodes and mage its lifecycle
+
+![image](https://github.com/user-attachments/assets/1140a640-e937-4b83-b567-8c35854cd7bb)
