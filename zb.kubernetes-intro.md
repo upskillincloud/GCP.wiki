@@ -109,3 +109,15 @@ Node Management
 ![image](https://github.com/user-attachments/assets/171186b2-b6bb-4592-bb63-775e43a7d9ba)
 
 ![image](https://github.com/user-attachments/assets/3e075759-1a22-44ca-ac3b-b8b61df4cc75)
+
+## Manifest file
+This manifest file defines a desired state for a Pod: its name and a specific container image for it to run.
+
+Required fields include: apiVersion, which states the Kubernetes API version used to create the object, kind, which states the object
+
+you want (in this case, a Pod), and metadata, which identifies the object name, unique ID, and an optional namespace.
+
+If several objects are related, it’s a best practice to define them all in the same YAML file.
+
+## some screenshot
+![image](https://github.com/user-attachments/assets/fa5b8687-bdfd-439a-8482-20c93af4675a)
