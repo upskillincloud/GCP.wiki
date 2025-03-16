@@ -54,6 +54,8 @@ Kubernetes has several container runtime choices, but the linux component of it 
 ## kubeproxy component
 ![image](https://github.com/user-attachments/assets/7e334711-5957-49d5-8f44-08bc78262586)
 
+![image](https://github.com/user-attachments/assets/af31978f-ec09-4f8e-bc79-8d0272286ac0)
+
 
 
 
