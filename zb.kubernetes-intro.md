@@ -121,3 +121,14 @@ If several objects are related, it’s a best practice to define them all in the
 
 ## some screenshot
 ![image](https://github.com/user-attachments/assets/fa5b8687-bdfd-439a-8482-20c93af4675a)
+
+## Version control is important and *Cloud source repositories* should be used
+We strongly recommend saving YAML files in version-control repositories so it’s easier to track and manage changes and to undo those changes when necessary.
+
+It’s also helpful when recreating or restoring a cluster.
+
+Cloud Source Repositories is a popular service for this purpose.
+
+https://youtu.be/Z7l9l1tNfN0
+
+![image](https://github.com/user-attachments/assets/d4e41553-60fd-4790-b015-0bf1a8a4a25d)
