@@ -91,3 +91,9 @@ With the Standard mode, you manage the underlying infrastructure, including conf
 Node Management
 ![image](https://github.com/user-attachments/assets/dc763d66-6b67-4886-b5ef-f75524a1794c)
 
+
+![image](https://github.com/user-attachments/assets/c15596ff-3aa9-4ed2-828d-c9439dc538a3)
+
+
+
+
