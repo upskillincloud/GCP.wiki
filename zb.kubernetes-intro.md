@@ -86,3 +86,4 @@ With the Standard mode, you manage the underlying infrastructure, including conf
 
 
 
+![image](https://github.com/user-attachments/assets/4854a5cc-7f6f-4c40-a7fe-7fd263cd0af0)
