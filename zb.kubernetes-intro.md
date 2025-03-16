@@ -56,7 +56,30 @@ Kubernetes has several container runtime choices, but the linux component of it 
 
 ![image](https://github.com/user-attachments/assets/af31978f-ec09-4f8e-bc79-8d0272286ac0)
 
+## start here ##
+And finally, there is the kube-proxy component, which maintains network connectivity among the Pods in a cluster.
 
+In open source Kubernetes, network connectivity is accomplished by using the firewalling capabilities of iptables, which are built into the Linux kernel.
 
+We saw that the Kubernetes Control Plane is a complex management system.
+
+But how is GKE different from Kubernetes?
+
+From the user’s perspective, it’s a lot simpler.
+
+GKE manages all the control plane components for us.
+
+It still exposes an IP address to which we send all of our Kubernetes API
+
+requests, but GKE is responsible for provisioning and managing all the control plane infrastructure behind it.
+
+It also eliminates the need for a separate control plane.
+
+Node configuration and management depends on the type of GKE mode you use.
+
+With the Autopilot mode, which is recommended, GKE manages the underlying infrastructure such as node configuration, auto scaling, auto-upgrades, baseline security configurations, and baseline networking configuration.
+
+With the Standard mode, you manage the underlying infrastructure, including configuring the individual nodes.
+## End here
 
 
