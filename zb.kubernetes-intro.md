@@ -82,4 +82,7 @@ With the Autopilot mode, which is recommended, GKE manages the underlying infras
 With the Standard mode, you manage the underlying infrastructure, including configuring the individual nodes.
 ## End here
 
+![image](https://github.com/user-attachments/assets/9db9c1b7-f86c-4b5c-ac92-cfdc633eadc2)
+
+
 
