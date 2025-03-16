@@ -149,3 +149,15 @@ https://youtu.be/Z7l9l1tNfN0
 
 ![image](https://github.com/user-attachments/assets/29d0d955-fb5e-4245-ba40-c4b244f1e180)
 
+![image](https://github.com/user-attachments/assets/4f14ac10-441a-4252-9f97-06d9c799f84c)
+
+
+Launch three replica of same container
+
+![image](https://github.com/user-attachments/assets/84112e14-bcb0-437c-82cd-5cfbc1c8af04)
+
+
+![image](https://github.com/user-attachments/assets/dcf0ceef-8a6d-4a62-a4e8-ee4cfa56e440)
+
+
+
