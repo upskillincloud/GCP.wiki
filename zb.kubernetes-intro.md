@@ -100,4 +100,7 @@ Node Management
 
 ![image](https://github.com/user-attachments/assets/1b2af5aa-67c7-48d6-a57c-7a0a734e9245)
 
+![image](https://github.com/user-attachments/assets/b5ba273e-de8b-4b41-bb79-09b4b2a1d8ea)
+
+
 
