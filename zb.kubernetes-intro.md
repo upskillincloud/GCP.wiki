@@ -37,3 +37,7 @@ Nodes are computes or VM having Pods
 ![image](https://github.com/user-attachments/assets/352046a4-62da-43f4-bf47-3e2802558f86)
 
 ![image](https://github.com/user-attachments/assets/ae302bc2-d688-44ae-813a-f3178c434021)
+
+# We can think kublet as an agent in each node.
+![image](https://github.com/user-attachments/assets/e2f82d4c-9c9c-4061-b5cd-df49a364fd38)
+
