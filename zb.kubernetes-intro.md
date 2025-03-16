@@ -44,3 +44,12 @@ Nodes are computes or VM having Pods
 ## Controler uses kublet to start the nodes and mage its lifecycle
 
 ![image](https://github.com/user-attachments/assets/1140a640-e937-4b83-b567-8c35854cd7bb)
+
+## Container run time is the software used to launch a container from a container image
+
+Kubernetes has several container runtime choices, but the linux component of it uses *containerd* the runtime component of Docker.
+
+![image](https://github.com/user-attachments/assets/ab4f3d6f-9a04-4004-b197-b028b58cd823)
+
+
+
