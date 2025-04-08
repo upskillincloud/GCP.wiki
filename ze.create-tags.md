@@ -17,3 +17,7 @@
 ![image](https://github.com/user-attachments/assets/c6e41247-8865-4bf0-b878-f0cbdb7b1054)
 
 
+post that u can add organization policies on tags
+
+https://www.youtube.com/watch?v=fHjlrBTFVl4
+
