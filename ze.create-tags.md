@@ -5,3 +5,12 @@
 
 
 ![image](https://github.com/user-attachments/assets/30ee3cf0-e2ab-4637-9e9e-5ae246997d93)
+
+## Attach tag to keys
+
+![image](https://github.com/user-attachments/assets/d9a4fe76-ecb7-45c9-a7fb-476702bc101f)
+
+![image](https://github.com/user-attachments/assets/dd38cea6-c107-4240-939b-93fc9c59c374)
+
+![image](https://github.com/user-attachments/assets/a01eef76-0f86-4688-9775-a77fa8380451)
+
