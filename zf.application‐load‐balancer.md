@@ -49,3 +49,10 @@ reserve a subnet for Load baancer
 
 
 ![image](https://github.com/user-attachments/assets/b28f7d47-a1e0-4194-bfe5-92bd869a3f14)
+
+
+![image](https://github.com/user-attachments/assets/c9c63135-d242-4a4c-aa0b-e81c65f1c822)
+
+
+![image](https://github.com/user-attachments/assets/4574737d-b771-4418-8a09-678a31a75850)
+
