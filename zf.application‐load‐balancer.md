@@ -10,4 +10,9 @@
 ![image](https://github.com/user-attachments/assets/f47cd93a-894b-40b5-b3d0-174b008fdfef)
 
 
+reserve a subnet for Load baancer
+
+![image](https://github.com/user-attachments/assets/e64d17cc-a847-495b-9770-4dddb2340422)
+
+
 
