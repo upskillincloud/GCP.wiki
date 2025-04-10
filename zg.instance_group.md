@@ -20,3 +20,17 @@
 
 # Create instance group
 
+![image](https://github.com/user-attachments/assets/f6a743ff-ba0c-4fee-b655-31271fc33f1a)
+
+
+![image](https://github.com/user-attachments/assets/18671083-e4d7-4c3a-b3f3-e94069fcfeab)
+
+![image](https://github.com/user-attachments/assets/b8a14d92-1e12-43bc-a7b7-68aa01302b57)
+
+
+![image](https://github.com/user-attachments/assets/3dd3b490-ec32-44bb-b133-fcf8122cbc20)
+
+
+![image](https://github.com/user-attachments/assets/0898de12-fe05-4de0-a1f7-acc15e040ebc)
+
+
