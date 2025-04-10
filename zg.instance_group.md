@@ -13,3 +13,5 @@ create-instance-template
 
 ![image](https://github.com/user-attachments/assets/b3a04a82-bb4a-4236-85bc-81652c65f184)
 
+![image](https://github.com/user-attachments/assets/8f7bc552-318c-499e-ad01-cac41fbc02a8)
+
