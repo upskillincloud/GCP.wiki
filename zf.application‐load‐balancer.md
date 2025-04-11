@@ -61,3 +61,11 @@ reserve a subnet for Load baancer
 
 
 ![image](https://github.com/user-attachments/assets/20885237-d45c-4424-a92b-6fa3adf912b7)
+
+
+# if you reserve an IP for frontend u can assign multiple ip
+
+![image](https://github.com/user-attachments/assets/d9a8d2d3-471c-4a66-bd35-2dcecd340542)
+
+
+![image](https://github.com/user-attachments/assets/8f00166f-16c2-4b99-8adc-7b24788f9f25)
