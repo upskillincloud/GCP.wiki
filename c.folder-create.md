@@ -1,4 +1,6 @@
 got IAM 
+
+
 https://console.cloud.google.com/cloud-resource-manager?authuser=1&organizationId=1078652680561&orgonly=true&supportedpurview=organizationId
 click on maanage resource
 
