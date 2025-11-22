@@ -46,3 +46,15 @@ Isolates managed services traffic, keeps data flow internal, meets regulatory or
 <hr class="bg-subtle h-px border-0" node="[object Object]">
 </body>
 </html>
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Feature | Purpose | Where Set | Main Use Case | Security
+-- | -- | -- | -- | --
+Private Google Access | VMs access Google APIs sans public IP | Subnet | API calls to Google services from private VMs | Avoids public IP exposure for API/service calls
+Private Services Access | VPC to Google-managed svc (e.g. SQL) | VPC | Create private IPs for Google managed services | Internal-only connectivity for managed services
+
+</body></html><!--EndFragment-->
+</body>
+</html>
