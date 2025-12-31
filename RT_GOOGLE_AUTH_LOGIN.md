@@ -6,7 +6,7 @@ To run the same Terraform but use **Google login instead of the JSON key**, swit
 ## 1. Changes on your laptop
 
 1. **Install gcloud CLI** (if not already)
-    - Download and install from: https://cloud.google.com/sdk.[^1]
+    - Download and install from: https://cloud.google.com/sdk?hl=en
 2. **Login and set ADC**
 
 ```bash
