@@ -1,5 +1,5 @@
 
-# NOW SAME TERRAFORM I WANT TO EXECUTE BUT USE GOOGLE AUTH LOGIN ISTEAD OF KEYS I NEED STEPS BOTH AT MY LAPTOP AND ON GCP
+#  TERRAFORM  USE GOOGLE AUTH LOGIN 
 
 To run the same Terraform but use **Google login instead of the JSON key**, switch to Application Default Credentials (ADC) with `gcloud`.[^1][^2]
 
