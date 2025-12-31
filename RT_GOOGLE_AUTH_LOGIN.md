@@ -1,4 +1,3 @@
-<img src="https://r2cdn.perplexity.ai/pplx-full-logo-primary-dark%402x.png" style="height:64px;margin-right:32px"/>
 
 # NOW SAME TERRAFORM I WANT TO EXECUTE BUT USE GOOGLE AUTH LOGIN ISTEAD OF KEYS I NEED STEPS BOTH AT MY LAPTOP AND ON GCP
 
